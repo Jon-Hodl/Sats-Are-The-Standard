@@ -33,7 +33,7 @@ The widget uses historical Bitcoin price data to calculate how many satoshis wer
 |------|-------------|
 | `index.html` | The complete standalone widget (HTML, CSS, and JavaScript) |
 | `README.md` | This file |
-| `LICENSE` | Apache 2.0 license |
+| `LICENSE` | MIT license |
 
 ## Dependencies
 
@@ -48,7 +48,7 @@ Bitcoin price data is sourced from the [Bitcoin Price Archive](https://github.co
 
 ## License
 
-Apache 2.0 — see [LICENSE](./LICENSE) for details.
+[MIT License](./LICENSE) — see the LICENSE file for full terms.
 
 ## Contributing
 
