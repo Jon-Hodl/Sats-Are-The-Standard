@@ -6,7 +6,9 @@ Instead of asking "how many dollars is one bitcoin?", this tool flips the questi
 
 ## Live Demo
 
-Open `index.html` in any modern web browser. No build step or server required.
+🚀 **Try it now:** https://jon-hodl.github.io/Sats-Are-The-Standard/
+
+Or open `index.html` locally in any modern web browser. No build step or server required.
 
 ## Features
 
