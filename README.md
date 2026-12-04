@@ -4,6 +4,8 @@ A standalone, interactive Bitcoin widget that visualizes prices **priced in sats
 
 Instead of asking "how many dollars is one bitcoin?", this tool flips the question: **how many sats does it take to buy a dollar, a coffee, or anything else?** As Bitcoin's purchasing power grows, the sat-denominated cost of goods and services falls — and this widget makes that trend visible.
 
+Learn more at [what is bitcoin](https://www.whatisbitcoin.com).
+
 ## Live Demo
 
 🚀 **Try it now:** https://jon-hodl.github.io/Sats-Are-The-Standard/
